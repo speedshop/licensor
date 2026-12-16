@@ -1,0 +1,128 @@
+{
+  "contents": [
+    {
+      "id": 10,
+      "title": "Section: Performance Measurement",
+      "position": 100,
+      "s3_key": "intro_0.md",
+      "style": "text",
+      "indent": 0,
+      "product": 0,
+      "created_at": "2020-11-22T18:52:11.751Z",
+      "updated_at": "2020-11-22T18:52:11.751Z"
+    },
+    {
+      "id": 11,
+      "title": "Welcome to the Workshop",
+      "position": 0,
+      "s3_key": "video_0_0.mp4",
+      "style": "video",
+      "indent": 0,
+      "product": 0,
+      "created_at": "2020-11-22T18:52:11.751Z",
+      "updated_at": "2020-11-22T18:52:11.751Z"
+    },
+    {
+      "id": 12,
+      "title": "Section Header Without File",
+      "position": 50,
+      "s3_key": null,
+      "style": "header",
+      "indent": 1,
+      "product": 0,
+      "created_at": "2020-11-22T18:52:11.751Z",
+      "updated_at": "2020-11-22T18:52:11.751Z"
+    },
+    {
+      "id": 13,
+      "title": "Deep Dive: Nested Path & Spaces",
+      "position": 200,
+      "s3_key": "nested/file with spaces.mp4",
+      "style": "video",
+      "indent": 2,
+      "product": 0,
+      "created_at": "2020-11-22T18:52:11.751Z",
+      "updated_at": "2020-11-22T18:52:11.751Z"
+    },
+    {
+      "id": 20,
+      "title": "Sidekiq Chapter 2",
+      "position": 20,
+      "s3_key": "ch2.mp4",
+      "style": "video",
+      "indent": 1,
+      "product": 1,
+      "created_at": "2021-10-26T21:52:57.949Z",
+      "updated_at": "2021-10-26T21:52:57.949Z"
+    },
+    {
+      "id": 21,
+      "title": "Introduction",
+      "position": 0,
+      "s3_key": "intro.md",
+      "style": "text",
+      "indent": 0,
+      "product": 1,
+      "created_at": "2021-10-26T21:52:57.949Z",
+      "updated_at": "2021-10-26T21:52:57.949Z"
+    },
+    {
+      "id": 22,
+      "title": "Sidekiq Section Without File",
+      "position": 10,
+      "s3_key": null,
+      "style": "header",
+      "indent": 0,
+      "product": 1,
+      "created_at": "2021-10-26T21:52:57.949Z",
+      "updated_at": "2021-10-26T21:52:57.949Z"
+    }
+  ],
+  "license_keys": [
+    {
+      "id": 1,
+      "key": "mykey",
+      "email": null,
+      "email_changed": false,
+      "product": 0,
+      "created_at": "2021-01-01T00:00:00.000Z",
+      "updated_at": "2021-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "key": "rpw_with_email",
+      "email": "existing@example.com",
+      "email_changed": false,
+      "product": 0,
+      "created_at": "2021-01-01T00:00:00.000Z",
+      "updated_at": "2021-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "key": "email_changed_key",
+      "email": "locked@example.com",
+      "email_changed": true,
+      "product": 0,
+      "created_at": "2021-01-01T00:00:00.000Z",
+      "updated_at": "2021-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "key": "sipvalid",
+      "email": "sip@example.com",
+      "email_changed": false,
+      "product": 1,
+      "created_at": "2021-10-26T21:52:57.949Z",
+      "updated_at": "2021-10-26T21:52:57.949Z"
+    },
+    {
+      "id": 5,
+      "key": "to_delete_key",
+      "email": null,
+      "email_changed": false,
+      "product": 0,
+      "created_at": "2021-01-01T00:00:00.000Z",
+      "updated_at": "2021-01-01T00:00:00.000Z"
+    }
+  ]
+}

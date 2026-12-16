@@ -1,0 +1,16 @@
+{
+  "name": "rpw-licensor",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test:rails": "node test/characterization/run_rails.mjs",
+    "test:worker": "node test/characterization/run_worker.mjs",
+    "test:parity": "npm run test:rails && npm run test:worker"
+  },
+  "devDependencies": {
+    "miniflare": "^4.20250508.0",
+    "wrangler": "^4.16.0"
+  }
+}
