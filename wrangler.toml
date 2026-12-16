@@ -1,0 +1,12 @@
+name = "rpw-licensor"
+main = "worker/index.js"
+compatibility_date = "2025-05-01"
+workers_dev = false
+
+[vars]
+AWS_REGION = "us-east-1"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "rpw-licensor"
+database_id = "a1a3dba9-4b36-4e12-944e-65e4f3383d14"

@@ -25,3 +25,6 @@
 .env
 
 *.nix
+/node_modules
+/.wrangler
+/vendor/bundle
